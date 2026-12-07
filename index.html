@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <link rel="stylesheet" href="style.css">
+   <title>JavaScript Yahtzee</title>
+</head>
+
+<body>
+   <h1>SCOREBLOK</h1>
+
+   <button id="button">Gooi!</button>
+   <br><br>
+
+   <img class="dice image" src="1.jpg" style="width: 50px; height: auto;" />
+   <img class="dice image" src="2.jpg" style="width: 50px; height: auto;" />
+   <img class="dice image" src="3.jpg" style="width: 50px; height: auto;" />
+   <img class="dice image" src="4.jpg" style="width: 50px; height: auto;" />
+   <img class="dice image" src="5.jpg" style="width: 50px; height: auto;" />
+   <br><br>
+
+   <table>
+      <tr>
+         <th>Deel 1</th>
+         <th>Punten telling</th>
+         <th>1e spel</th>
+      </tr>
+      <tr>
+         <td>Enen</td>
+         <td>Tel alle Enen</td>
+         <td class="count">0</td>
+      </tr>
+      <tr>
+         <td>Tweeën</td>
+         <td>Tel alle Tweeën</td>
+         <td class="count">0</td>
+      </tr>
+      <tr>
+         <td>Drieën</td>
+         <td>Tel alle Drieën</td>
+         <td class="count">0</td>
+      </tr>
+      <tr>
+         <td>Vieren</td>
+         <td>Tel alle Vieren</td>
+         <td class="count">0</td>
+      </tr>
+      <tr>
+         <td>Vijven</td>
+         <td>Tel alle Vijven</td>
+         <td class="count">0</td>
+      </tr>
+      <tr>
+         <td>Zessen</td>
+         <td>Tel alle Zessen</td>
+         <td class="count">0</td>
+      </tr>
+      <tr>
+         <td colspan="2">Totaal aantal punten ➡️</td>
+         <td class="count" id="Totaal aantal punten">0</td>
+      </tr>
+      <tr>
+         <td><s>Bonus</s></td>
+         <td><s> Als puntentotaal 63 of meer = 35 punten </s></td>
+         <td class="count"><s>0</s></td>
+      </tr>
+      <tr>
+         <td colspan="2">Totaal van de bovenste helft ➡️</td>
+         <td class="count" id="Totaal van de bovenste helft">0</td>
+      </tr>
+   </table>
+
+   <br><br>
+
+   <table>
+      <tr>
+         <th>Deel 2</th>
+         <th>Punten telling</th>
+         <th>1e spel</th>
+      </tr>
+      <tr>
+         <td>Drie gelijke</td>
+         <td>3 dezelfde</td>
+         <td class="count" id="Drie gelijke">0</td>
+      </tr>
+      <tr>
+         <td>Vier gelijke</td>
+         <td>4 dezelfde</td>
+         <td class="count" id="Vier gelijke">0</td>
+      </tr>
+      <tr>
+         <td>Full House</td>
+         <td>2 + 3 dezelfde = 25 punten</td>
+         <td class="count" id="Full House">0</td>
+      </tr>
+      <tr>
+         <td>Kleine straat</td>
+         <td>4 opeenvolgende nummers = 30 punten</td>
+         <td class="count" id="Kleine straat">0</td>
+      </tr>
+      <tr>
+         <td>Grote straat</td>
+         <td>5 opeenvolgende nummers = 40 punten</td>
+         <td class="count" id="Grote straat">0</td>
+      </tr>
+      <tr>
+         <td>Yahtzee</td>
+         <td>5 dezelfde = 50 punten</td>
+         <td class="count" id="Yahtzee">0</td>
+      </tr>
+      <tr>
+         <td>Kans</td>
+         <td>Willekeurige combinatie</td>
+         <td class="count" id="Kans">0</td>
+      </tr>
+      <tr>
+         <td colspan="2">Totaal van de onderste helft ➡️</td>
+         <td class="count" id="Totaal van de onderste helft">0</td>
+      </tr>
+      <tr>
+         <td colspan="2">Totaal Generaal ➡️</td>
+         <td class="count" id="Totaal Generaal">0</td>
+      </tr>
+   </table>
+
+   <script src="script.js"></script>
+</body>
+
+</html>

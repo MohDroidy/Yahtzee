@@ -1,0 +1,17 @@
+body {
+  font-family: sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td,
+th {
+  border: 1px solid #888;
+  padding: 10px;
+}
+
+th {
+  text-align: left;
+}
